@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scratch Хичээл - Хөгжилтэй Кодлол</title>
+    <style>
+        /* ВЭБИЙН ЕРӨНХИЙ ЗАГВАР */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0faff; /* Гэгээлэг цэнхэр фон */
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ТОЛГОЙ ХЭСЭГ (HEADER) */
+        header {
+            background-color: #ffab19; /* Scratch-ийн улбар шар өнгө */
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            border-bottom: 5px solid #e69500;
+        }
+
+        /* ГОЛ ХЭСЭГ */
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 20px; /* Бөөрөнхий булан */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 { margin: 0; font-size: 2.5rem; }
+        h2 { color: #855cd6; border-bottom: 2px dashed #855cd6; padding-bottom: 10px; }
+
+        /* ХИЧЭЭЛИЙН АЛХМУУДЫН ЗАГВАР */
+        .step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-left: 8px solid #4ca5ff;
+            border-radius: 10px;
+        }
+
+        .step-number {
+            background-color: #4ca5ff;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        /* ТОВЧЛУУРЫН ЗАГВАР */
+        .btn {
+            display: inline-block;
+            background-color: #4db542; /* Ногоон өнгө */
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.2s;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            transform: scale(1.1); /* Хулгана очиход томрох эффект */
+            background-color: #45a03a;
+        }
+
+        /* ЗУРГИЙН ХЭСЭГ */
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #ddd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            margin: 10px 0;
+            color: #777;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🐱 Scratch-аар тоглоом хийцгээе!</h1>
+        <p>Өнөөдрийн хичээл: Муурыг хөдөлгөж сурах</p>
+    </header>
+
+    <div class="container">
+        <h2>Хичээлийн алхмууд</h2>
+
+        <div class="step">
+            <div class="step-number">1</div>
+            <div>
+                <strong>Scratch-ийг нээх:</strong> 
+                <p>Эхлээд <a href="https://scratch.mit.edu" target="_blank">scratch.mit.edu</a> сайт руу ороод "Create" товчийг дараарай.</p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">2</div>
+            <div>
+                <strong>Үйл явдал (Events) сонгох:</strong> 
+                <p>"When green flag clicked" гэсэн шар блокыг кодын талбар руу чирч оруулна.</p>
+                <div class="image-placeholder"> <img src="picture.png" width="600" height="200"> </div>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">3</div>
+            <div>
+                <strong>Хөдөлгөөн нэмэх:</strong> 
+                <p>"Move 10 steps" блокыг аваад өмнөх блокныхоо доор залгаарай.</p>
+            </div>
+        </div>
+
+        <center>
+            <a href="game.html" class="btn">тоглоом </a>
+        </center>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: #888; font-size: 0.8rem;">
+        <p>&copy; 2026 ICT Клуб - Хүүхэд бүр код бичиж чадна</p>
+    </footer>
+
+</body>
+</html>
